@@ -27,13 +27,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DevScenarioHttpInterceptor",
-            url: "https://github.com/devscenario/httpinterceptor-ios/releases/download/1.0.5/DevScenarioHttpInterceptor.xcframework.zip",
-            checksum: "5f96b9b7912a847687e910e7830e3cac7eeae84ac835af46303d23da13311c53"
+            url: "https://github.com/devscenario/httpinterceptor-ios/releases/download/1.0.6/DevScenarioHttpInterceptor.xcframework.zip",
+            checksum: "52b7aa094d39b7c5402afcd29a9b7e0df2f251354f270de13cdfe22ec9777495"
         ),
         .binaryTarget(
             name: "DevScenarioHttpInterceptorAutoBootstrap",
-            url: "https://github.com/devscenario/httpinterceptor-ios/releases/download/1.0.5/DevScenarioHttpInterceptorAutoBootstrap.xcframework.zip",
-            checksum: "85bdbfec7f822b543c6fba32a03f2dc1d83bec1eb9cc715eba9c98dfe9759b90"
+            url: "https://github.com/devscenario/httpinterceptor-ios/releases/download/1.0.6/DevScenarioHttpInterceptorAutoBootstrap.xcframework.zip",
+            checksum: "7282122a4c140e32e94a9805fc13c1c310f16a834202541b81c1b25b00352907"
         ),
     ]
 )
